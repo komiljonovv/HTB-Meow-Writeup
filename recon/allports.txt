@@ -1,0 +1,9 @@
+# Nmap 7.991 scan initiated Fri Jan  1 16:30:37 2027 as: /usr/lib/nmap/nmap --privileged -p- --min-rate 1500 -T4 -Pn -oN /mnt/c/Users/uznbc/AppData/Local/Temp/claude/s/840590893003/scratchpad/meow/allports.txt 10.129.143.30
+Warning: 10.129.143.30 giving up on port because retransmission cap hit (6).
+Nmap scan report for 10.129.143.30
+Host is up (0.21s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT   STATE SERVICE
+23/tcp open  telnet
+
+# Nmap done at Fri Jan  1 16:31:35 2027 -- 1 IP address (1 host up) scanned in 57.79 seconds
